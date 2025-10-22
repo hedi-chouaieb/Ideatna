@@ -1,13 +1,17 @@
+import { fakeProductsDetails } from "./fakeProductsDetails";
+
 export const fakeArtisanCards = [
   {
     "id": 1,
     "name": "Hakim Ben Nasr",
+    "portrait": "/fake/artisans/artisan (10).png",
+    "bannerImage": "/fake/artisans/artisan (15).png",
     "location": "Nabeul",
     "region": "nabeul",
     "craft": "potter",
     "materials": ["clay", "tin-glaze", "cobalt-pigment"],
     "culturalTags": ["family-workshop", "coastal-craft"],
-    "quote": "The blue of our pottery reflects both the Mediterranean sky and centuries of Andalusian heritage.",
+    "quote": "Our pottery reflects both the Mediterranean sky and centuries of Andalusian heritage.",
     "rating": 4.8,
     "totalOrders": 287,
     "yearsActive": 15,
@@ -17,11 +21,13 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (10).png",
     "workshop": "/fake/workshops/workshop (5).png",
-    "products": ["/fake/products/product (50).png", "/fake/products/product (43).png"]
+    "products": [fakeProductsDetails[8].heroImage, fakeProductsDetails[9].heroImage, fakeProductsDetails[10].heroImage]
   },
   {
     "id": 2,
     "name": "Leila Dridi",
+    "portrait": "/fake/artisans/artisan (19).png",
+    "bannerImage": "/fake/artisans/artisan (6).png",
     "location": "Guellala",
     "region": "djerba",
     "craft": "ceramist",
@@ -37,11 +43,13 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (19).png",
     "workshop": "/fake/workshops/workshop (3).png",
-    "products": ["/fake/products/product (24).png", "/fake/products/product (65).png", "/fake/products/product (36).png"]
+    "products": [fakeProductsDetails[1].heroImage, fakeProductsDetails[2].heroImage, fakeProductsDetails[3].heroImage]
   },
   {
     "id": 3,
     "name": "Fatima Kacem",
+    "portrait": "/fake/artisans/artisan (5).png",
+    "bannerImage": "/fake/artisans/artisan (14).png",
     "location": "Kairouan",
     "region": "kairouan",
     "craft": "rug-weaver",
@@ -57,11 +65,13 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (5).png",
     "workshop": "/fake/workshops/workshop (6).png",
-    "products": ["/fake/products/product (74).png", "/fake/products/product (45).png"]
+    "products": [fakeProductsDetails[13].heroImage, fakeProductsDetails[14].heroImage, fakeProductsDetails[15].heroImage]
   },
   {
     "id": 4,
     "name": "Idir Amazigh",
+    "portrait": "/fake/artisans/artisan (20).png",
+    "bannerImage": "/fake/artisans/artisan (11).png",
     "location": "Kesra",
     "region": "siliana",
     "craft": "textile-weaver",
@@ -77,11 +87,13 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (20).png",
     "workshop": "/fake/workshops/workshop (4).png",
-    "products": ["/fake/products/product (61).png", "/fake/products/product (58).png"]
+    "products": [fakeProductsDetails[19].heroImage, fakeProductsDetails[20].heroImage, fakeProductsDetails[21].heroImage]
   },
   {
     "id": 5,
     "name": "Youssef Hammoud",
+    "portrait": "/fake/artisans/artisan (27).png",
+    "bannerImage": "/fake/artisans/artisan (4).png",
     "location": "Sfax",
     "region": "sfax",
     "craft": "coppersmith",
@@ -97,11 +109,13 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (27).png",
     "workshop": "/fake/workshops/workshop (1).png",
-    "products": ["/fake/products/product (42).png", "/fake/products/product (54).png", "/fake/products/product (49).png"]
+    "products": [fakeProductsDetails[25].heroImage, fakeProductsDetails[26].heroImage, fakeProductsDetails[27].heroImage]
   },
   {
     "id": 6,
     "name": "Salem Oasis",
+    "portrait": "/fake/artisans/artisan (22).png",
+    "bannerImage": "/fake/artisans/artisan (24).png",
     "location": "Tozeur",
     "region": "tozeur",
     "craft": "palm-weaver",
@@ -117,6 +131,6 @@ export const fakeArtisanCards = [
     "flag": "🇹🇳",
     "avatar": "/fake/artisans/artisan (22).png",
     "workshop": "/fake/workshops/workshop (2).png",
-    "products": ["/fake/products/product (56).png", "/fake/products/product (75).png"]
+    "products": [fakeProductsDetails[31].heroImage, fakeProductsDetails[32].heroImage, fakeProductsDetails[33].heroImage]
   }
 ];

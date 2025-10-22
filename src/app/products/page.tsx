@@ -87,23 +87,35 @@ const ProductsPage = () => {
           {viewMode === 'grid' ? (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {sortedProducts.map(product => (
-                <ProductCard
+                <a
                   key={product.id}
-                  product={product}
-                  isFavorite={favorites.has(product.id)}
-                  onToggleFavorite={toggleFavorite}
-                />
+                  href={`/products/${product.id}`}
+                  className="block focus:outline-none focus:ring-2 focus:ring-amber-600 rounded"
+                  aria-label={`View details for ${product.title}`}
+                >
+                  <ProductCard
+                    product={product}
+                    isFavorite={favorites.has(product.id)}
+                    onToggleFavorite={toggleFavorite}
+                  />
+                </a>
               ))}
             </div>
           ) : (
             <div className="space-y-4">
               {sortedProducts.map(product => (
-                <ProductListItem
+                <a
                   key={product.id}
-                  product={product}
-                  isFavorite={favorites.has(product.id)}
-                  onToggleFavorite={toggleFavorite}
-                />
+                  href={`/products/${product.id}`}
+                  className="block focus:outline-none focus:ring-2 focus:ring-amber-600 rounded"
+                  aria-label={`View details for ${product.title}`}
+                >
+                  <ProductListItem
+                    product={product}
+                    isFavorite={favorites.has(product.id)}
+                    onToggleFavorite={toggleFavorite}
+                  />
+                </a>
               ))}
             </div>
           )}

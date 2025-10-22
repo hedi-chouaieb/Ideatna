@@ -15,13 +15,13 @@ const EmailSignup = () => {
             placeholder="Your email address"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="flex-1 px-4 py-3 rounded-md text-stone-800 focus:outline-none focus:ring-2 focus:ring-amber-300"
+            className="flex-1 px-4 py-3 rounded-md text-white focus:outline-none ring-2 ring-white"
           />
           <button className="bg-stone-800 hover:bg-stone-900 text-white px-6 py-3 rounded-md font-medium transition-colors">
             Join Community
           </button>
         </div>
-        <p className="text-amber-200 text-sm mt-4">Get 10% off your first order • Unsubscribe anytime</p>
+        <p className="text-white text-sm mt-4">Get 10% off your first order • Unsubscribe anytime</p>
       </div>
     </section>
   );

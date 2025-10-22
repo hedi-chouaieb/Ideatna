@@ -3,7 +3,6 @@
 import ArtisanBanner from '@/components/artisans/ArtisanBanner';
 import ArtisanConnection from '@/components/artisans/ArtisanConnection';
 import ArtisanCurrentReality from '@/components/artisans/ArtisanCurrentReality';
-import ArtisanEnding from '@/components/artisans/ArtisanEnding';
 import ArtisanIntro from '@/components/artisans/ArtisanIntro';
 import ArtisanParticles from '@/components/artisans/ArtisanParticles';
 import ArtisanProductCollection from '@/components/artisans/ArtisanProductCollection';
@@ -81,7 +80,7 @@ const ArtisanProfile = () => {
         <ArtisanTimeline messyTimeline={artisan.messyTimeline} />
         <ArtisanCurrentReality currentStruggles={artisan.currentStruggles} />
         <ArtisanConnection />
-        <ArtisanEnding endNote={artisan.endNote} />
+        {/* <ArtisanEnding endNote={artisan.endNote} /> */}
       </div>
     </div>
   );

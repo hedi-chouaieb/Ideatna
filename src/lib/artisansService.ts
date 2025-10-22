@@ -2,7 +2,6 @@
 import axios from 'axios';
 import { fakeArtisanCards } from './fakeData/fakeArtisans';
 import { fakeCulturalTagColor } from './fakeData/fakeCulturalTagColor';
-import { fakeFeaturedArtisans } from './fakeData/fakeFeaturedArtisans';
 import { Artisan, ArtisanCard, ArtisansDetail, CulturalTagColor, FilterOptions } from './types';
 
 
@@ -19,7 +18,7 @@ export const fetchCulturalTagColor = async (): Promise<CulturalTagColor> => {
 
 export const fetchFeaturedArtisans = async (): Promise<Artisan[]> => {
   if (isFake) {
-    return fakeFeaturedArtisans;
+    return fakeArtisanCards;
   }
   const { data } = await axios.get<Artisan[]>(`${API_BASE_URL}/api/artisans/featured`);
   return data;

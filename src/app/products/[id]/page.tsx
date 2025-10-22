@@ -8,6 +8,7 @@ import ProductGallery from '@/components/products/ProductGallery';
 import ProductHero from '@/components/products/ProductHero';
 import ProductRelated from '@/components/products/ProductRelated';
 import { useProductDetails } from '@/hooks/useProductDetails';
+import { useRelatedProducts } from '@/hooks/useRelatedProducts';
 import { notFound, useParams } from 'next/navigation';
 
 
@@ -15,6 +16,7 @@ const ArtisanProductPage = () => {
   const params = useParams();
   const id = Array.isArray(params?.id) ? params.id[0] : params?.id;
   const { product, loading } = useProductDetails(id);
+  const { relatedProducts, loading: relatedLoading } = useRelatedProducts(id);
   if (!loading && !product) {
     notFound();
   }
@@ -49,7 +51,9 @@ const ArtisanProductPage = () => {
             </div>
           </section>
           <ProductCustomerReflections reflections={product.customerReflections} />
-          <ProductRelated relatedProducts={product.relatedProducts} />
+          {!relatedLoading && relatedProducts && relatedProducts.length > 0 && (
+            <ProductRelated relatedProducts={relatedProducts} />
+          )}
           <ProductClosingQuote portrait={product.artisan.portrait} name={product.artisan.name} />
         </>
       )}

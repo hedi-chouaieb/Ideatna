@@ -2,7 +2,7 @@ export const fakeProductCards = [
   {
     "id": 1,
     "title": "Nabeul Ceramic Plate",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 38,
     "story": "Hand-painted with ancestral geometric patterns using cobalt minerals from the Cap Bon peninsula",
@@ -12,13 +12,13 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 47,
     "stock": 12,
-    "image": "/fake/products/product (7).png"
+    "image": "/fake/products/leila_dridi/product (3)/product (1).png"
 
   },
   {
     "id": 2,
     "title": "Nabeul Flower Vase",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 65,
     "story": "Slender vessel featuring Ottoman-inspired tulip motifs, fired in traditional wood kilns",
@@ -28,13 +28,13 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 32,
     "stock": 8,
-    "image": "/fake/products/product (27).png"
+    "image": "/fake/products/leila_dridi/product (5)/product (1).png"
 
   },
   {
     "id": 3,
     "title": "Nabeul Tagine Pot",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 52,
     "story": "Conical-lidded cooker designed for slow simmering of lamb with prunes and almonds",
@@ -44,12 +44,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 41,
     "stock": 15,
-    "image": "/fake/products/product (24).png"
+    "image": "/fake/products/leila_dridi/product (4)/product (1).png"
   },
   {
     "id": 4,
     "title": "Perfume Burner (Mabkhara)",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 45,
     "story": "Perforated dome releasing jasmine-infused smoke during traditional ceremonies",
@@ -59,12 +59,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 28,
     "stock": 7,
-    "image": "/fake/products/product (65).png"
+    "image": "/fake/products/leila_dridi/product (2)/product (1).png"
   },
   {
     "id": 5,
     "title": "Zellige Tile Panel",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 120,
     "story": "9-piece mosaic recreating Andalusian palace patterns with lapis lazuli accents",
@@ -74,12 +74,12 @@ export const fakeProductCards = [
     "rating": 5.0,
     "reviews": 19,
     "stock": 3,
-    "image": "/fake/products/product (4).png"
+    "image": "/fake/products/leila_dridi/product (1)/product (1).png"
   },
   {
     "id": 6,
     "title": "Fruit Serving Bowl",
-    "artisan": "Nabeul Potter",
+    "artisan": "Leila Dridi",
     "region": "Nabeul",
     "price": 48,
     "story": "Sun-shaped bowl with raised edges for displaying seasonal fruits at festivities",
@@ -89,12 +89,12 @@ export const fakeProductCards = [
     "rating": 4.5,
     "reviews": 36,
     "stock": 10,
-    "image": "/fake/products/product (72).png"
+    "image": "/fake/products/leila_dridi/product (6)/product (1).png"
   },
   {
     "id": 7,
     "title": "Guellala Water Jar",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 85,
     "story": "Porous amphora cooling water through evaporation in Berber courtyards",
@@ -104,12 +104,12 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 53,
     "stock": 6,
-    "image": "/fake/products/product (50).png"
+    "image": "/fake/products/hakim_ben_nasr/product (6)/product (1).png"
   },
   {
     "id": 8,
     "title": "Guellala Cooking Tajine",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 42,
     "story": "Earthenware vessel for communal stews, seasoned through generations of use",
@@ -119,12 +119,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 67,
     "stock": 18,
-    "image": "/fake/products/product (53).png"
+    "image": "/fake/products/hakim_ben_nasr/product (1)/product (1).png"
   },
   {
     "id": 9,
     "title": "Incense Burner (Majmar)",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 28,
     "story": "Miniature pyramid with triangular vents for desert resin purification rituals",
@@ -134,12 +134,12 @@ export const fakeProductCards = [
     "rating": 4.3,
     "reviews": 22,
     "stock": 14,
-    "image": "/fake/products/product (43).png"
+    "image": "/fake/products/hakim_ben_nasr/product (5)/product (1).png"
   },
   {
     "id": 10,
     "title": "Oil Lamp (Qandil)",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 31,
     "story": "Ancient-design lamp with finger-grooved handle for nocturnal fishing trips",
@@ -149,12 +149,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 39,
     "stock": 9,
-    "image": "/fake/products/product (64).png"
+    "image": "/fake/products/hakim_ben_nasr/product (4)/product (1).png"
   },
   {
     "id": 11,
     "title": "Camel Figurine",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 23,
     "story": "Symbol of Saharan travel, molded from clay gathered near Ghriba synagogue",
@@ -164,12 +164,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 44,
     "stock": 20,
-    "image": "/fake/products/product (33).png"
+    "image": "/fake/products/hakim_ben_nasr/product (3)/product (1).png"
   },
   {
     "id": 12,
     "title": "Grain Storage Jar",
-    "artisan": "Guellala Ceramist",
+    "artisan": "Hakim Ben Nasr",
     "region": "Djerba",
     "price": 78,
     "story": "Wide-bellied vessel preserving harvests through drought seasons",
@@ -179,12 +179,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 38,
     "stock": 11,
-    "image": "/fake/products/product (70).png"
+    "image": "/fake/products/hakim_ben_nasr/product (2)/product (1).png"
   },
   {
     "id": 13,
     "title": "Kairouan Medallion Carpet",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 850,
     "story": "Centerpiece carpet with 400 knots/sq inch, woven for Ramadan gatherings",
@@ -194,12 +194,12 @@ export const fakeProductCards = [
     "rating": 5.0,
     "reviews": 29,
     "stock": 2,
-    "image": "/fake/products/product (74).png"
+    "image": "/fake/products/fatima_kacem/product (2)/product (1).png"
   },
   {
     "id": 14,
     "title": "Prayer Rug (Sajjada)",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 220,
     "story": "Mihrab-arch design oriented toward Mecca with silk-thread highlights",
@@ -209,12 +209,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 57,
     "stock": 7,
-    "image": "/fake/products/product (34).png"
+    "image": "/fake/products/fatima_kacem/product (5)/product (1).png"
   },
   {
     "id": 15,
     "title": "Bridal Carpet (Zarbia)",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 1200,
     "story": "Dowry piece requiring 8 months' labor, featuring fertility symbols",
@@ -224,12 +224,12 @@ export const fakeProductCards = [
     "rating": 5.0,
     "reviews": 18,
     "stock": 1,
-    "image": "/fake/products/product (38).png"
+    "image": "/fake/products/fatima_kacem/product (3)/product (1).png"
   },
   {
     "id": 16,
     "title": "Room-Size Carpet",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 1950,
     "story": "Grand reception carpet with border patterns from Great Mosque architecture",
@@ -239,12 +239,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 15,
     "stock": 1,
-    "image": "/fake/products/product (37).png"
+    "image": "/fake/products/fatima_kacem/product (4)/product (1).png"
   },
   {
     "id": 17,
     "title": "Accent Rug (Khoti)",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 165,
     "story": "Doorway guardian with diamond lattice to trap negative energy",
@@ -254,12 +254,12 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 42,
     "stock": 9,
-    "image": "/fake/products/product (41).png"
+    "image": "/fake/products/fatima_kacem/product (1)/product (1).png"
   },
   {
     "id": 18,
     "title": "Cushion Cover (Mekass)",
-    "artisan": "Kairouan Rug Weaver",
+    "artisan": "Fatima Kacem",
     "region": "Kairouan",
     "price": 95,
     "story": "Miniature carpet technique adapted for seating, with silk tassels",
@@ -269,12 +269,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 63,
     "stock": 14,
-    "image": "/fake/products/product (45).png"
+    "image": "/fake/products/fatima_kacem/product (6)/product (1).png"
   },
   {
     "id": 19,
     "title": "Berber Blanket (Fouta)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 115,
     "story": "Nomadic warmth woven with undyed wool from mountain-grazed sheep",
@@ -284,12 +284,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 88,
     "stock": 22,
-    "image": "/fake/products/product (58).png"
+    "image": "/fake/products/idir_amazigh/product (5)/product (1).png"
   },
   {
     "id": 20,
     "title": "Tent Panel (Klim)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 240,
     "story": "Portable home section with tribal marriage symbols in crimson and indigo",
@@ -299,12 +299,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 37,
     "stock": 5,
-    "image": "/fake/products/product (52).png"
+    "image": "/fake/products/idir_amazigh/product (6)/product (1).png"
   },
   {
     "id": 21,
     "title": "Cushion Cover (M'tass)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 45,
     "story": "Geometric storytelling through triangles representing mountain peaks",
@@ -314,12 +314,12 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 121,
     "stock": 30,
-    "image": "/fake/products/product (57).png"
+    "image": "/fake/products/idir_amazigh/product (4)/product (1).png"
   },
   {
     "id": 22,
     "title": "Storage Bag (Koffa)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 68,
     "story": "Bride's trousseau carrier with reinforced handles for desert journeys",
@@ -329,12 +329,12 @@ export const fakeProductCards = [
     "rating": 4.5,
     "reviews": 56,
     "stock": 17,
-    "image": "/fake/products/product (75).png"
+    "image": "/fake/products/idir_amazigh/product (3)/product (1).png"
   },
   {
     "id": 23,
     "title": "Shawl (Burnous)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 89,
     "story": "Hooded shepherd's cloak with hidden pockets for medicinal herbs",
@@ -344,12 +344,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 72,
     "stock": 13,
-    "image": "/fake/products/product (61).png"
+    "image": "/fake/products/idir_amazigh/product (2)/product (1).png"
   },
   {
     "id": 24,
     "title": "Bridal Belt (Hzam)",
-    "artisan": "Berber Weaver",
+    "artisan": "Idir Amazigh",
     "region": "Kesra",
     "price": 155,
     "story": "Seven-strand fertility belt with silver amulet casings",
@@ -359,12 +359,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 41,
     "stock": 4,
-    "image": "/fake/products/product (59).png"
+    "image": "/fake/products/idir_amazigh/product (1)/product (1).png"
   },
   {
     "id": 25,
     "title": "Engraved Tray (Siniya)",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 185,
     "story": "Moon-shaped serving tray with Quranic verse borders",
@@ -374,12 +374,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 64,
     "stock": 9,
-    "image": "/fake/products/product (42).png"
+    "image": "/fake/products/youssef_hammoud/product (6)/product (1).png"
   },
   {
     "id": 26,
     "title": "Chemsiya Lantern",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 110,
     "story": "Starburst-patterned light caster for Ramadan nights",
@@ -389,12 +389,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 93,
     "stock": 15,
-    "image": "/fake/products/product (11).png"
+    "image": "/fake/products/youssef_hammoud/product (5)/product (1).png"
   },
   {
     "id": 27,
     "title": "Coffee Pot (Rouwaya)",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 95,
     "story": "Long-spouted server for ceremonial pouring height",
@@ -404,12 +404,12 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 78,
     "stock": 11,
-    "image": "/fake/products/product (32).png"
+    "image": "/fake/products/youssef_hammoud/product (4)/product (1).png"
   },
   {
     "id": 28,
     "title": "Ewer & Basin Set",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 230,
     "story": "Welcome ritual set with rosewater containment",
@@ -419,12 +419,12 @@ export const fakeProductCards = [
     "rating": 5.0,
     "reviews": 49,
     "stock": 6,
-    "image": "/fake/products/product (49).png"
+    "image": "/fake/products/youssef_hammoud/product (3)/product (1).png"
   },
   {
     "id": 29,
     "title": "Finjan Holder",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 75,
     "story": "Ornate stand preventing heat transfer to surfaces",
@@ -434,12 +434,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 85,
     "stock": 18,
-    "image": "/fake/products/product (46).png"
+    "image": "/fake/products/youssef_hammoud/product (2)/product (1).png"
   },
   {
     "id": 30,
     "title": "Decorative Plate",
-    "artisan": "Coppersmith",
+    "artisan": "Youssef Hammoud",
     "region": "Tunis",
     "price": 150,
     "story": "Wall art with chasing technique depicting Medina archways",
@@ -449,12 +449,12 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 36,
     "stock": 7,
-    "image": "/fake/products/product (54).png"
+    "image": "/fake/products/youssef_hammoud/product (1)/product (1).png"
   },
   {
     "id": 31,
     "title": "Harvest Basket",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 55,
     "story": "Double-walled carrier for date harvesting with shoulder strap",
@@ -464,12 +464,12 @@ export const fakeProductCards = [
     "rating": 4.7,
     "reviews": 112,
     "stock": 25,
-    "image": "/fake/products/product (63).png"
+    "image": "/fake/products/salem_oasis/product (1)/product (1).png"
   },
   {
     "id": 32,
     "title": "Kabbous Hat",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 28,
     "story": "Conical sun protector with internal sweatband",
@@ -479,12 +479,12 @@ export const fakeProductCards = [
     "rating": 4.4,
     "reviews": 167,
     "stock": 42,
-    "image": "/fake/products/product (44).png"
+    "image": "/fake/products/salem_oasis/product (2)/product (1).png"
   },
   {
     "id": 33,
     "title": "Decorative Mat (Hasira)",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 75,
     "story": "Prayer surface with directional weave pattern",
@@ -494,12 +494,12 @@ export const fakeProductCards = [
     "rating": 4.6,
     "reviews": 58,
     "stock": 16,
-    "image": "/fake/products/product (56).png"
+    "image": "/fake/products/salem_oasis/product (4)/product (1).png"
   },
   {
     "id": 34,
     "title": "Hand Fan (Mirkha)",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 19,
     "story": "Wedding guest favor with henna pattern inspiration",
@@ -509,12 +509,12 @@ export const fakeProductCards = [
     "rating": 4.3,
     "reviews": 204,
     "stock": 65,
-    "image": "/fake/products/product (62).png"
+    "image": "/fake/products/salem_oasis/product (3)/product (1).png"
   },
   {
     "id": 35,
     "title": "Fruit Serving Tray",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 42,
     "story": "Coiled design allowing airflow to preserve freshness",
@@ -524,12 +524,12 @@ export const fakeProductCards = [
     "rating": 4.8,
     "reviews": 91,
     "stock": 28,
-    "image": "/fake/products/product (73).png"
+    "image": "/fake/products/salem_oasis/product (6)/product (1).png"
   },
   {
     "id": 36,
     "title": "Woven Camel Figurine",
-    "artisan": "Palm Leaf Weaver",
+    "artisan": "Salem Oasis",
     "region": "Tozeur",
     "price": 32,
     "story": "Caravan tribute with date-palm hump symbolism",
@@ -539,6 +539,6 @@ export const fakeProductCards = [
     "rating": 4.9,
     "reviews": 77,
     "stock": 37,
-    "image": "/fake/products/product (68).png"
+    "image": "/fake/products/salem_oasis/product (5)/product (1).png"
   }
 ]

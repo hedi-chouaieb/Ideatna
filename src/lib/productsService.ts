@@ -1,15 +1,12 @@
 import axios from 'axios';
-import { fakeBestSellers } from './fakeData/fakeBestSellers';
 import { fakeCategories } from './fakeData/fakeCategories';
 import { fakeFeaturedCategories } from './fakeData/fakeFeaturedCategories';
-import { fakeFeaturedProducts } from './fakeData/fakeFeaturedProducts';
 import { fakeImpactTags } from './fakeData/fakeImpactTags';
 import { fakeMaterials } from './fakeData/fakeMaterials';
 import { fakeProductCards } from './fakeData/fakeProductCards';
 import { fakeProductsDetails } from './fakeData/fakeProductsDetails';
 import { fakeRegions } from './fakeData/fakeRegions';
-import { Product } from './product';
-import { Category, FeaturedCategory, FeaturedProduct, ImpactTag, Material, ProductCard, ProductsDetail, Region } from './types';
+import { Category, FeaturedCategory, FeaturedProduct, ImpactTag, Material, ProductCard, ProductsDetail, ProductsDetailRelatedProduct, Region } from './types';
 
 const isFake = typeof process !== 'undefined' && process.env.NEXT_PUBLIC_FAKE_DATA === 'true';
 const API_BASE_URL = process.env.NEXT_PUBLIC_BACK_URL || '';
@@ -38,23 +35,11 @@ export const fetchImpactTags = async (): Promise<ImpactTag[]> => {
   return data;
 };
 
-export const fetchBestSellers = async (): Promise<Product[]> => {
+export const fetchBestSellers = async (): Promise<ProductCard[]> => {
   if (isFake) {
-    return fakeBestSellers.map(item => ({
-      id: String(item.id),
-      name: item.name,
-      images: [item.image],
-      price: item.price,
-      artisan: item.artisan,
-      rating: item.rating,
-      category: '',
-      description: '',
-      specs: {},
-      shortDescription: '',
-      formattedPrice: `$${item.price}`
-    })) as Product[];
+    return fakeProductCards.slice(20, 24);
   }
-  const { data } = await axios.get<Product[]>(`${API_BASE_URL}/api/products/best-sellers`);
+  const { data } = await axios.get<ProductCard[]>(`${API_BASE_URL}/api/products/best-sellers`);
   return data;
 };
 
@@ -96,7 +81,7 @@ export const fetchCategories = async (): Promise<Category[]> => {
 
 export const fetchFeaturedProducts = async (): Promise<FeaturedProduct[]> => {
   if (isFake) {
-    return fakeFeaturedProducts;
+    return Object.values(fakeProductsDetails).slice(20, 26);
   }
   const { data } = await axios.get<FeaturedProduct[]>(`${API_BASE_URL}/api/products/featured`);
   return data;
@@ -107,5 +92,29 @@ export const fetchMaterials = async (): Promise<Material[]> => {
     return fakeMaterials as Material[];
   }
   const { data } = await axios.get<Material[]>(`${API_BASE_URL}/api/products/materials`);
+  return data;
+};
+
+export const fetchRelatedProducts = async (id: string | number): Promise<ProductsDetailRelatedProduct[]> => {
+  if (isFake) {
+    const numId = typeof id === 'string' ? Number(id) : id;
+    const all = fakeProductsDetails as Record<number, ProductsDetail>;
+    const requested = all[numId];
+    if (!requested) return [];
+    const artisanName = requested.artisan?.name;
+    if (!artisanName) return [];
+
+    const related = Object.entries(all)
+      .filter(([key, value]) => Number(key) !== numId && value?.artisan?.name === artisanName)
+      .map(([key, value]) => ({
+        id: Number(key),
+        name: value.name,
+        price: value.price,
+        image: value.heroImage || (value.gallery && value.gallery[0]) || ''
+      })) as ProductsDetailRelatedProduct[];
+
+    return related.slice(0, 4);
+  }
+  const { data } = await axios.get<ProductsDetailRelatedProduct[]>(`${API_BASE_URL}/api/products/related/${id}`);
   return data;
 };

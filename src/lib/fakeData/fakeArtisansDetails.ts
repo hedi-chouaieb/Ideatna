@@ -1,3 +1,5 @@
+import { fakeProductsDetails } from "./fakeProductsDetails";
+
 export const fakeArtisansDetails = {
   "leila-dridi": {
     "name": "Leila Dridi",
@@ -9,7 +11,6 @@ export const fakeArtisansDetails = {
     "portrait": "/fake/artisans/artisan (19).png",
     "bannerImage": "/fake/artisans/artisan (6).png",
     "storyIntro": "Leila, guardian of Guellala's unglazed terracotta tradition, where every curve holds 3,000 years of island memory.",
-
     "fragments": [
       {
         "type": "voice",
@@ -29,7 +30,6 @@ export const fakeArtisansDetails = {
         "text": "See these scars? Each tells of clay that fought me. The beautiful ones always do."
       }
     ],
-
     "studioMoments": [
       {
         "image": "/fake/workshops/workshop (3).png",
@@ -47,57 +47,21 @@ export const fakeArtisansDetails = {
         "sound": "Crackling olive wood, singing cicadas"
       },
       {
-        "image": "/fake/products/product (4).png",
+        "image": "/fake/products/product (23).png",
         "caption": "Wall of failures. My most honest teachers.",
         "sound": "Wind whistling through cracked vessels"
       }
     ],
-
-    "products": [
-      {
-        "id": 1,
-        "name": "Phoenician Water Jar",
-        "price": "$120",
-        "status": "Fired in olive wood ashes",
-        "image": "/fake/products/product (7).png",
-        "confession": "This shape hasn't changed since Carthage. When I make it, I feel ancient hands guiding mine.",
-        "availability": "Last of this firing"
-      },
-      {
-        "id": 2,
-        "name": "Desert Whisper Jug",
-        "price": "$85",
-        "status": "Still smelling of woodsmoke",
-        "image": "/fake/products/product (72).png",
-        "confession": "The spiral pattern came to me in a dream. Took six attempts to get the curves right.",
-        "availability": "One of a kind"
-      },
-      {
-        "id": 3,
-        "name": "Cracked Blessing Bowl",
-        "price": "$45",
-        "status": "Kiln-cracked but stronger",
-        "image": "/fake/products/product (24).png",
-        "confession": "Cracked during firing. I filled the fissures with salt from Djerba's coast. Now it sings when touched.",
-        "availability": "Imperfectly perfect"
-      },
-      {
-        "id": 4,
-        "name": "Bride's First Water",
-        "price": "$200",
-        "status": "Traditional wedding vessel",
-        "image": "/fake/products/product (65).png",
-        "confession": "My hands shook making this. In our culture, it carries a bride's first household water. No room for error.",
-        "availability": "Commissioned (ready in 3 moons)"
-      }
-    ],
+    "products": [fakeProductsDetails[1], fakeProductsDetails[2], fakeProductsDetails[3], fakeProductsDetails[4]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "Tourists want perfect symmetry. But true terracotta breathes like living skin - uneven, alive.",
         "buyer": "Leila to disappointed customer"
       },
       {
+        "rating": 3,
         "text": "Found your jar in a Paris flea market! It holds my olive oil now. Tastes like Djerba sunshine.",
         "buyer": "Emilie from Marseille"
       }
@@ -176,51 +140,16 @@ export const fakeArtisansDetails = {
       }
     ],
 
-    "products": [
-      {
-        "id": 1,
-        "name": "Guellala Water Jar",
-        "price": "$85",
-        "status": "Glaze still dreaming",
-        "image": "/fake/products/product (50).png",
-        "confession": "Painted during the September equinox. The blue contains actual ground lapis from Afghanistan.",
-        "availability": "One of three"
-      },
-      {
-        "id": 2,
-        "name": "Guellala Cooking Tajine",
-        "price": "$42",
-        "status": "Kiln-kissed perfection",
-        "image": "/fake/products/product (53).png",
-        "confession": "The geometric flaw near the edge? That's where my hand shook remembering my wife's laugh.",
-        "availability": "Companion piece available"
-      },
-      {
-        "id": 3,
-        "name": "Incense Burner (Majmar)",
-        "price": "$28",
-        "status": "Defied tradition",
-        "image": "/fake/products/product (43).png",
-        "confession": "Purple manganese instead of cobalt. My ancestors would disapprove. Let them haunt me.",
-        "availability": "Brave collectors only"
-      },
-      {
-        "id": 4,
-        "name": "Oil Lamp (Qandil)",
-        "price": "$31",
-        "status": "Flawed but luminous",
-        "image": "/fake/products/product (64).png",
-        "confession": "The kiln crack revealed quartz in the clay. Now it catches light like stars.",
-        "availability": "Waiting for poet"
-      }
-    ],
+    "products": [fakeProductsDetails[7], fakeProductsDetails[8], fakeProductsDetails[9], fakeProductsDetails[10]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "People want 'authentic' but complain about brushstrokes. Machine perfection has no soul!",
         "buyer": "Hakim after tourist complaint"
       },
       {
+        "rating": 3,
         "text": "Your tile hangs in my Madrid kitchen. When sunset hits the cobalt, I taste oranges from Granada.",
         "buyer": "Carlos from Spain"
       }
@@ -278,11 +207,6 @@ export const fakeArtisansDetails = {
 
     "studioMoments": [
       {
-        "image": "/fake/products/product (66).png",
-        "caption": "Dawn prayer before the loom. First light blesses the knots.",
-        "sound": "Faint call to prayer, rustling wool"
-      },
-      {
         "image": "/fake/artisans/artisan (21).png",
         "caption": "My grandmother's comb - still smoothing generations of wool.",
         "sound": "Wood on wool, rhythmic scraping"
@@ -299,51 +223,16 @@ export const fakeArtisansDetails = {
       }
     ],
 
-    "products": [
-      {
-        "id": 1,
-        "name": "Kairouan Medallion Carpet",
-        "price": "$850",
-        "status": "Blessed by Imam",
-        "image": "/fake/products/product (74).png",
-        "confession": "Wove this during Ramadan night prayers. Contains exactly 99,000 knots - one for each name of God.",
-        "availability": "Sacred art (not for feet)"
-      },
-      {
-        "id": 2,
-        "name": "Bridal Carpet (Zarbia)",
-        "price": "$1,200",
-        "status": "Traditionally washed in rosewater",
-        "image": "/fake/products/product (38).png",
-        "confession": "Commissioned for a wedding. The crimson comes from brides' henna left to soak in dye pots.",
-        "availability": "Custom orders (6 months)"
-      },
-      {
-        "id": 3,
-        "name": "Accent Rug (Khoti)",
-        "price": "$165",
-        "status": "Slightly imperfect",
-        "image": "/fake/products/product (41).png",
-        "confession": "My granddaughter's first knot is hidden in the border. It wobbles like her first step.",
-        "availability": "Family heirloom quality"
-      },
-      {
-        "id": 4,
-        "name": "Cushion Cover (Mekass)",
-        "price": "$95",
-        "status": "Stained with memory",
-        "image": "/fake/products/product (45).png",
-        "confession": "The brown patch? That's where my tears fell when I heard my sister passed. I left it as the rug's heart.",
-        "availability": "Carries grief and grace"
-      }
-    ],
+    "products": [fakeProductsDetails[13], fakeProductsDetails[14], fakeProductsDetails[15], fakeProductsDetails[16]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "Foreigners ask 'How fast can you make another?' They don't understand - these knots contain years of my life.",
         "buyer": "Fatima to impatient collector"
       },
       {
+        "rating": 3,
         "text": "Your rug hangs in my Toronto home. When I pray toward Mecca, my forehead touches your woven blessings.",
         "buyer": "Kareem from Canada"
       }
@@ -422,51 +311,16 @@ export const fakeArtisansDetails = {
       }
     ],
 
-    "products": [
-      {
-        "id": 1,
-        "name": "Chemsiya Lantern",
-        "price": "$110",
-        "status": "Still warm from polishing",
-        "image": "/fake/products/product (11).png",
-        "confession": "Hammered during full moon. The perforations contain actual constellations from that night.",
-        "availability": "One of its kind"
-      },
-      {
-        "id": 2,
-        "name": "Engraved Tray (Siniya)",
-        "price": "$350",
-        "status": "Engraved with protective verses",
-        "image": "/fake/products/product (42).png",
-        "confession": "The central rosette has 99 petals - one for each name of God to bless the marriage.",
-        "availability": "Custom inscriptions available"
-      },
-      {
-        "id": 3,
-        "name": "Coffee Pot (Rouwaya)",
-        "price": "$95",
-        "status": "Defied tradition",
-        "image": "/fake/products/product (32).png",
-        "confession": "Made the spouts asymmetrical. My master would've beaten me for such heresy in my apprenticeship.",
-        "availability": "For the unconventional"
-      },
-      {
-        "id": 4,
-        "name": "Decorative Plate",
-        "price": "$150",
-        "status": "Accidental beauty",
-        "image": "/fake/products/product (54).png",
-        "confession": "Overheated in the forge. The rainbow patina can't be replicated - fire's signature.",
-        "availability": "Flawed masterpiece"
-      }
-    ],
+    "products": [fakeProductsDetails[25], fakeProductsDetails[26], fakeProductsDetails[27], fakeProductsDetails[28]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "People want 'antique finish' but complain about tarnish. Don't they know copper lives and breathes?",
         "buyer": "Youssef to complaining tourist"
       },
       {
+        "rating": 3,
         "text": "Your lamp hangs in my Istanbul café. When light passes through, it paints Ottoman shadows on my walls.",
         "buyer": "Mehmet from Turkey"
       }
@@ -532,64 +386,19 @@ export const fakeArtisansDetails = {
         "image": "/fake/artisans/artisan (13).png",
         "caption": "The braiding trance - when fingers move faster than thought.",
         "sound": "Fronds rustling like desert snakes"
-      },
-      {
-        "image": "/fake/products/product (68).png",
-        "caption": "Sun-drying station. Where green becomes gold.",
-        "sound": "Wind chimes made of broken weaving"
-      },
-      {
-        "image": "/fake/products/product (40).png",
-        "caption": "The 'almost' corner - pieces that didn't find their spirit.",
-        "sound": "Dry leaves skittering"
       }
     ],
 
-    "products": [
-      {
-        "id": 1,
-        "name": "Harvest Basket",
-        "price": "$150",
-        "status": "Still smelling of desert rain",
-        "image": "/fake/products/product (63).png",
-        "confession": "Wove this during the date harvest. Sticky fingers left sweetness in the fibers.",
-        "availability": "Seasonal"
-      },
-      {
-        "id": 2,
-        "name": "Kabbous Hat",
-        "price": "$28",
-        "status": "Woven by moonlight",
-        "image": "/fake/products/product (44).png",
-        "confession": "The star pattern came to me in a dream. Took four attempts to capture the sky's geometry.",
-        "availability": "One of a kind"
-      },
-      {
-        "id": 3,
-        "name": "Decorative Mat (Hasira)",
-        "price": "$75",
-        "status": "Lined with wedding silk",
-        "image": "/fake/products/product (56).png",
-        "confession": "Contains seven secret compartments - for hopes too precious to share.",
-        "availability": "Commission only"
-      },
-      {
-        "id": 4,
-        "name": "Fruit Serving Tray",
-        "price": "$42",
-        "status": "Imperfectly perfect",
-        "image": "/fake/products/product (73).png",
-        "confession": "Meant to be a bread basket. The weave tightened crooked. Now it rocks like a desert cradle.",
-        "availability": "For unconventional souls"
-      }
-    ],
+    "products": [fakeProductsDetails[31], fakeProductsDetails[32], fakeProductsDetails[33], fakeProductsDetails[34]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "Tourists complain 'it's just dried leaves.' Then they buy plastic instead. The desert weeps.",
         "buyer": "Salem to indifferent visitor"
       },
       {
+        "rating": 3,
         "text": "Your basket carries my Berlin groceries. When it rustles, I hear Saharan winds in my kitchen.",
         "buyer": "Lena from Germany"
       }
@@ -653,14 +462,9 @@ export const fakeArtisansDetails = {
         "sound": "Sheep bleating, scissors snipping"
       },
       {
-        "image": "/fake/products/product (52).png",
+        "image": "/fake/artisans/artisan (1).png",
         "caption": "The dye pots - where roots and rocks become liquid history.",
         "sound": "Bubbling walnut dye, crackling fire"
-      },
-      {
-        "image": "/fake/products/product (28).png",
-        "caption": "Loom at midnight. Where patterns emerge like constellations.",
-        "sound": "Shuttle flying, owl outside"
       },
       {
         "image": "/fake/products/product (15).png",
@@ -669,51 +473,16 @@ export const fakeArtisansDetails = {
       }
     ],
 
-    "products": [
-      {
-        "id": 1,
-        "name": "Cushion Cover (M'tass)",
-        "price": "$45",
-        "status": "Still holding highland chill",
-        "image": "/fake/products/product (57).png",
-        "confession": "Wove my mother's funeral shawl pattern into this. The black triangles are our grief made visible.",
-        "availability": "Not for sleeping - for remembering"
-      },
-      {
-        "id": 2,
-        "name": "Cushion Cover (Mekass)",
-        "price": "$95",
-        "status": "Defied tradition",
-        "image": "/fake/products/product (45).png",
-        "confession": "Used the forbidden diamond pattern. It marks where our tribe sheltered resistance fighters.",
-        "availability": "For brave brides"
-      },
-      {
-        "id": 3,
-        "name": "Shawl (Burnous)",
-        "price": "$89",
-        "status": "Woven under meteor shower",
-        "image": "/fake/products/product (61).png",
-        "confession": "The wool came from sheep that grazed near ancient petroglyphs. Their fleece remembers the stars.",
-        "availability": "One constellation only"
-      },
-      {
-        "id": 4,
-        "name": "Bridal Belt (Hzam)",
-        "price": "$155",
-        "status": "Imperfectly powerful",
-        "image": "/fake/products/product (59).png",
-        "confession": "The tension failed midway. Instead of fixing it, I wove the flaw into drought patterns. Now it tells truth.",
-        "availability": "For those who honor cracks"
-      }
-    ],
+    "products": [fakeProductsDetails[19], fakeProductsDetails[20], fakeProductsDetails[21], fakeProductsDetails[22]],
 
     "realTalk": [
       {
+        "rating": 4,
         "text": "They want 'ethnic decor' but flinch when I explain the war patterns. Not all history is pretty.",
         "buyer": "Idir to uncomfortable buyer"
       },
       {
+        "rating": 3,
         "text": "Your blanket hangs in my Montreal home. When I touch the zigzags, I feel my grandmother's mountain village.",
         "buyer": "Amal from Canada"
       }

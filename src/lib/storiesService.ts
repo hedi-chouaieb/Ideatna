@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { fakeFeaturedStory } from './fakeData/fakeFeaturedStory';
+import { fakeArtisansDetails } from './fakeData/fakeArtisansDetails';
 import { fakeStories } from './fakeData/fakeStories';
 import { FeaturedStory, Story } from './types';
 
@@ -16,7 +16,7 @@ export const fetchStories = async (): Promise<Story[]> => {
 
 export const fetchFeaturedStory = async (): Promise<FeaturedStory> => {
   if (isFake) {
-    return fakeFeaturedStory;
+    return fakeArtisansDetails["youssef-hammoud"];
   }
   const { data } = await axios.get<FeaturedStory>(`${API_BASE_URL}/api/featured-story`);
   return data;

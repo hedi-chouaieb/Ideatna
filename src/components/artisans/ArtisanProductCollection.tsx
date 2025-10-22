@@ -1,9 +1,10 @@
-import { ArtisansDetailProduct } from '@/lib/types';
+import { ProductsDetail } from '@/lib/types';
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 
 export interface ArtisanProductCollectionProps {
-  products: ArtisansDetailProduct[];
+  products: ProductsDetail[];
   hoveredProduct: string | null;
   setHoveredProduct: (id: string | null) => void;
 }
@@ -27,30 +28,33 @@ const ArtisanProductCollection: React.FC<ArtisanProductCollectionProps> = ({ pro
           <div className="bg-white rounded-3xl shadow-lg overflow-hidden">
             <div className="relative">
               <Image
-                src={product.image}
+                src={product.heroImage || ''}
                 alt={product.name}
                 width={400}
                 height={256}
                 className="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute top-4 right-4 bg-amber-100 rounded-full px-3 py-1 text-xs text-amber-800">
+              {/* <div className="absolute top-4 right-4 bg-amber-100 rounded-full px-3 py-1 text-xs text-amber-800">
                 {product.availability}
-              </div>
+              </div> */}
             </div>
             <div className="p-6 space-y-1">
               <div>
                 <h3 className="text-xl font-medium text-stone-800">{product.name}</h3>
                 <p className="text-amber-600 font-bold">{product.price}</p>
-                <p className="text-stone-500 text-sm">{product.status}</p>
+                {/* <p className="text-stone-500 text-sm">{product.status}</p> */}
               </div>
               <div className="bg-stone-50 rounded-xl p-4">
                 <p className="text-stone-700 italic text-sm leading-relaxed">
-                  &quot;{product.confession}&quot;
+                  &quot;{product.heroTitle}&quot;
                 </p>
               </div>
-              <button className="w-full bg-stone-800 text-white py-3 rounded-full hover:bg-stone-700 transition-colors">
+              <Link
+                href={`/products/${product.id}`}
+                className="w-full block text-center bg-stone-800 text-white py-3 rounded-full hover:bg-stone-700 transition-colors"
+              >
                 This one speaks to me
-              </button>
+              </Link>
             </div>
           </div>
         </div>

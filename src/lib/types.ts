@@ -94,11 +94,12 @@ export interface ArtisansDetail {
   storyIntro: string;
   fragments: ArtisansDetailFragment[];
   studioMoments: ArtisansDetailStudioMoment[];
-  products: ArtisansDetailProduct[];
+  products: ProductsDetail[];
   realTalk: ArtisansDetailTestimonial[];
   messyTimeline: ArtisansDetailTimelineEvent[];
   currentStruggles: string;
   endNote: string;
+  location?: string;
 }
 
 export interface ArtisansDetailFragment {
@@ -126,7 +127,7 @@ export interface ArtisansDetailProduct {
 export interface ArtisansDetailTestimonial {
   text: string;
   buyer: string;
-  rating?: string;
+  rating?: number;
   name?: string;
   location?: string;
 }
@@ -141,9 +142,10 @@ export interface Artisan {
   name: string;
   craft: string;
   location: string;
-  image: string;
-  products: number;
-  productsImages: string[];
+  portrait: string;
+  bannerImage: string;
+  productsCount?: number;
+  products: string[];
 }
 
 export interface Product {
@@ -187,11 +189,11 @@ export interface FeaturedCategory {
 export interface FeaturedProduct {
   id: number;
   name: string;
-  artisan: string;
-  location: string;
-  price: number;
-  image: string;
-  story: string;
+  artisan: ProductsDetailArtisan;
+  location?: string;
+  price: string;
+  heroImage: string;
+  heroTitle: string;
 }
 
 export interface Testimonial {
@@ -209,8 +211,10 @@ export interface Stat {
 
 // Product Details (for product detail page)
 export interface ProductsDetail {
+  id: number;
   name: string;
   price: string;
+  rating: number;
   heroImage: string;
   heroTitle: string;
   heroSubtitle: string;
@@ -221,7 +225,6 @@ export interface ProductsDetail {
   purchase: ProductsDetailPurchase;
   artisan: ProductsDetailArtisan;
   customerReflections: ProductsDetailCustomerReflection[];
-  relatedProducts: ProductsDetailRelatedProduct[];
 }
 
 // Featured Story Types
@@ -236,13 +239,13 @@ export interface FeaturedStoryProduct {
 
 export interface FeaturedStory {
   name: string;
-  title: string;
-  description: string;
-  imageUrl: string;
-  imageAlt: string;
-  watchLabel: string;
-  visitLabel: string;
-  products: FeaturedStoryProduct[];
+  craft: string;
+  storyIntro: string;
+  bannerImage: string;
+  quote: string;
+  watchLabel?: string;
+  visitLabel?: string;
+  products: ProductsDetail[];
 }
 
 export interface ProductsDetailCulturalImpact {
@@ -280,6 +283,7 @@ export interface ProductsDetailCustomerReflection {
 }
 
 export interface ProductsDetailRelatedProduct {
+  id: number;
   name: string;
   price: string;
   image: string;

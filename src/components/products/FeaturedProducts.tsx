@@ -2,11 +2,17 @@ import { fetchFeaturedProducts } from '@/lib/productsService';
 import { FeaturedProduct } from '@/lib/types';
 import { Heart } from 'lucide-react';
 import Image from 'next/image';
+import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 
 const FeaturedProducts = () => {
   const [products, setProducts] = useState<FeaturedProduct[]>([]);
   const [hoveredProduct, setHoveredProduct] = useState<number | null>(null);
+  const router = useRouter();
+
+  const handleClick = (id: number) => {
+    router.push(`/products/${id}`);
+  };
 
   useEffect(() => {
     fetchFeaturedProducts().then(setProducts);
@@ -26,10 +32,11 @@ const FeaturedProducts = () => {
               className="group cursor-pointer bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden"
               onMouseEnter={() => setHoveredProduct(product.id)}
               onMouseLeave={() => setHoveredProduct(null)}
+              onClick={() => handleClick(product.id)}
             >
               <div className="relative overflow-hidden">
                 <Image
-                  src={product.image}
+                  src={product.heroImage}
                   alt={product.name}
                   width={400}
                   height={256}
@@ -37,7 +44,7 @@ const FeaturedProducts = () => {
                 />
                 {hoveredProduct === product.id && (
                   <div className="absolute inset-0 bg-black/60 flex items-center justify-center">
-                    <p className="text-white text-center px-4 text-sm leading-relaxed">{product.story}</p>
+                    <p className="text-white text-center px-4 text-sm leading-relaxed">{product.heroTitle}</p>
                   </div>
                 )}
                 <button className="absolute top-4 right-4 bg-white/90 p-2 rounded-full hover:bg-white transition-colors">
@@ -46,9 +53,9 @@ const FeaturedProducts = () => {
               </div>
               <div className="p-6">
                 <h3 className="text-lg font-semibold text-stone-800 mb-2">{product.name}</h3>
-                <p className="text-stone-600 text-sm mb-3">Made by {product.artisan} in {product.location}</p>
+                <p className="text-stone-600 text-sm mb-3">Made by {product.artisan.name} in {product.artisan.location}</p>
                 <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-amber-800">${product.price}</span>
+                  <span className="text-2xl font-bold text-amber-800">{product.price}</span>
                   <button className="bg-amber-800 text-white px-4 py-2 rounded-md hover:bg-amber-900 transition-colors duration-200 font-medium">
                     Add to Cart
                   </button>
